@@ -1,0 +1,191 @@
+[
+  {
+    "model": "text",
+    "seed": 11,
+    "best_epoch": 4,
+    "best_val_mae": 1.072036400437355,
+    "epochs": 22,
+    "seconds": 0.9082576999999219,
+    "param_count": 49410
+  },
+  {
+    "model": "text",
+    "seed": 22,
+    "best_epoch": 8,
+    "best_val_mae": 1.086130328476429,
+    "epochs": 26,
+    "seconds": 1.0361097999993945,
+    "param_count": 49410
+  },
+  {
+    "model": "text",
+    "seed": 33,
+    "best_epoch": 9,
+    "best_val_mae": 1.0610902607440948,
+    "epochs": 27,
+    "seconds": 0.8932089999998425,
+    "param_count": 49410
+  },
+  {
+    "model": "audio",
+    "seed": 11,
+    "best_epoch": 3,
+    "best_val_mae": 1.3794004023075104,
+    "epochs": 21,
+    "seconds": 0.6704794000006586,
+    "param_count": 578
+  },
+  {
+    "model": "audio",
+    "seed": 22,
+    "best_epoch": 10,
+    "best_val_mae": 1.3676885664463043,
+    "epochs": 28,
+    "seconds": 0.9047436999999263,
+    "param_count": 578
+  },
+  {
+    "model": "audio",
+    "seed": 33,
+    "best_epoch": 17,
+    "best_val_mae": 1.3754726946353912,
+    "epochs": 35,
+    "seconds": 1.0448976999996376,
+    "param_count": 578
+  },
+  {
+    "model": "vision",
+    "seed": 11,
+    "best_epoch": 4,
+    "best_val_mae": 1.4069038778543472,
+    "epochs": 22,
+    "seconds": 0.6233698000005461,
+    "param_count": 1538
+  },
+  {
+    "model": "vision",
+    "seed": 22,
+    "best_epoch": 1,
+    "best_val_mae": 1.3988743871450424,
+    "epochs": 19,
+    "seconds": 0.6020646000006309,
+    "param_count": 1538
+  },
+  {
+    "model": "vision",
+    "seed": 33,
+    "best_epoch": 16,
+    "best_val_mae": 1.3980586230754852,
+    "epochs": 34,
+    "seconds": 0.9918874000004507,
+    "param_count": 1538
+  },
+  {
+    "model": "concat",
+    "seed": 11,
+    "best_epoch": 20,
+    "best_val_mae": 1.0818260684609413,
+    "epochs": 38,
+    "seconds": 1.4891084999999293,
+    "param_count": 51202
+  },
+  {
+    "model": "concat",
+    "seed": 22,
+    "best_epoch": 12,
+    "best_val_mae": 1.0945898294448853,
+    "epochs": 30,
+    "seconds": 1.1944384999997055,
+    "param_count": 51202
+  },
+  {
+    "model": "concat",
+    "seed": 33,
+    "best_epoch": 7,
+    "best_val_mae": 1.0681341886520386,
+    "epochs": 25,
+    "seconds": 1.0668388000003688,
+    "param_count": 51202
+  },
+  {
+    "model": "concat_dropout",
+    "seed": 11,
+    "best_epoch": 11,
+    "best_val_mae": 1.066622033715248,
+    "epochs": 29,
+    "seconds": 1.1483321000005162,
+    "param_count": 51202
+  },
+  {
+    "model": "concat_dropout",
+    "seed": 22,
+    "best_epoch": 8,
+    "best_val_mae": 1.0618961155414581,
+    "epochs": 26,
+    "seconds": 1.133727600000384,
+    "param_count": 51202
+  },
+  {
+    "model": "concat_dropout",
+    "seed": 33,
+    "best_epoch": 5,
+    "best_val_mae": 1.0643958300352097,
+    "epochs": 23,
+    "seconds": 0.9556769000000713,
+    "param_count": 51202
+  },
+  {
+    "model": "gated_no_dropout",
+    "seed": 11,
+    "best_epoch": 16,
+    "best_val_mae": 1.0803873613476753,
+    "epochs": 34,
+    "seconds": 3.3059739000000263,
+    "param_count": 57955
+  },
+  {
+    "model": "gated_no_dropout",
+    "seed": 22,
+    "best_epoch": 3,
+    "best_val_mae": 1.1081308275461197,
+    "epochs": 21,
+    "seconds": 2.1918602000005194,
+    "param_count": 57955
+  },
+  {
+    "model": "gated_no_dropout",
+    "seed": 33,
+    "best_epoch": 6,
+    "best_val_mae": 1.0696627870202065,
+    "epochs": 24,
+    "seconds": 2.0811665000001085,
+    "param_count": 57955
+  },
+  {
+    "model": "gated",
+    "seed": 11,
+    "best_epoch": 7,
+    "best_val_mae": 1.0782220140099525,
+    "epochs": 25,
+    "seconds": 2.133329600000252,
+    "param_count": 57955
+  },
+  {
+    "model": "gated",
+    "seed": 22,
+    "best_epoch": 11,
+    "best_val_mae": 1.0635754093527794,
+    "epochs": 29,
+    "seconds": 2.5667598,
+    "param_count": 57955
+  },
+  {
+    "model": "gated",
+    "seed": 33,
+    "best_epoch": 11,
+    "best_val_mae": 1.07733716070652,
+    "epochs": 29,
+    "seconds": 2.611462999999276,
+    "param_count": 57955
+  }
+]

@@ -1,0 +1,136 @@
+{
+  "source_file": "aligned_50.pkl",
+  "feature_sha256": "d3994fd25681f9c7ad6e9c6596a6fe9b4beb85ff7d478ba978b124139002e5f9",
+  "matches_mmsa_published_aligned_50_sha256": true,
+  "source": "https://github.com/thuiar/MMSA#2-datasets",
+  "text_feature_provenance": "MMSA pre-extracted BERT features (frozen; no BERT fine-tuning)",
+  "modality_order": [
+    "text",
+    "audio",
+    "vision"
+  ],
+  "normalization": "Per-feature training-only mean and population standard deviation; std < 1e-6 replaced with 1",
+  "pooling": "Temporal masked mean; BERT attention includes special tokens; nonfinite feature values become zero",
+  "splits": {
+    "train": {
+      "n_samples": 1284,
+      "modalities": {
+        "text": {
+          "raw_shape": [
+            1284,
+            50,
+            768
+          ],
+          "pooled_dimension": 768,
+          "raw_nonfinite_values_replaced": 0,
+          "pooling_mask": "bert_attention_mask_including_special_tokens",
+          "empty_sequences": 0
+        },
+        "audio": {
+          "raw_shape": [
+            1284,
+            50,
+            5
+          ],
+          "pooled_dimension": 5,
+          "raw_nonfinite_values_replaced": 0,
+          "pooling_mask": "nonzero_frames",
+          "empty_sequences": 0
+        },
+        "vision": {
+          "raw_shape": [
+            1284,
+            50,
+            20
+          ],
+          "pooled_dimension": 20,
+          "raw_nonfinite_values_replaced": 0,
+          "pooling_mask": "nonzero_frames",
+          "empty_sequences": 1
+        }
+      }
+    },
+    "valid": {
+      "n_samples": 229,
+      "modalities": {
+        "text": {
+          "raw_shape": [
+            229,
+            50,
+            768
+          ],
+          "pooled_dimension": 768,
+          "raw_nonfinite_values_replaced": 0,
+          "pooling_mask": "bert_attention_mask_including_special_tokens",
+          "empty_sequences": 0
+        },
+        "audio": {
+          "raw_shape": [
+            229,
+            50,
+            5
+          ],
+          "pooled_dimension": 5,
+          "raw_nonfinite_values_replaced": 0,
+          "pooling_mask": "nonzero_frames",
+          "empty_sequences": 0
+        },
+        "vision": {
+          "raw_shape": [
+            229,
+            50,
+            20
+          ],
+          "pooled_dimension": 20,
+          "raw_nonfinite_values_replaced": 0,
+          "pooling_mask": "nonzero_frames",
+          "empty_sequences": 0
+        }
+      }
+    },
+    "test": {
+      "n_samples": 686,
+      "modalities": {
+        "text": {
+          "raw_shape": [
+            686,
+            50,
+            768
+          ],
+          "pooled_dimension": 768,
+          "raw_nonfinite_values_replaced": 0,
+          "pooling_mask": "bert_attention_mask_including_special_tokens",
+          "empty_sequences": 0
+        },
+        "audio": {
+          "raw_shape": [
+            686,
+            50,
+            5
+          ],
+          "pooled_dimension": 5,
+          "raw_nonfinite_values_replaced": 0,
+          "pooling_mask": "nonzero_frames",
+          "empty_sequences": 0
+        },
+        "vision": {
+          "raw_shape": [
+            686,
+            50,
+            20
+          ],
+          "pooled_dimension": 20,
+          "raw_nonfinite_values_replaced": 0,
+          "pooling_mask": "nonzero_frames",
+          "empty_sequences": 1
+        }
+      }
+    }
+  },
+  "input_dims": {
+    "text": 768,
+    "audio": 5,
+    "vision": 20
+  },
+  "id_overlap_check": "passed: no sample ID shared between train/valid/test"
+}

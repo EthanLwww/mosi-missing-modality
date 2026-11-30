@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.egg-info/
+data/raw/*.pkl
+*.part
+
+# Local data and build artifacts
+/data/raw/
+/data/processed/*.npz
+/results/reproduce/
+/tmp/
+/*.zip
