@@ -1,0 +1,6 @@
+{
+  "seconds": 17.184542338829488,
+  "peak_allocated_mib": 104.783203125,
+  "device": "NVIDIA A800-SXM4-80GB",
+  "cuda": "11.8"
+}

@@ -2,7 +2,26 @@
 
 按照课程 `Final_PJ.pptx` 第 10 页实现，并覆盖第 12–13 页的实验与交付要求。输入是 CMU-MOSI / MMSA 预提取的文本、声音、画面特征及三个可用性标记，输出为 −3 到 +3 的情感分数。
 
-## 项目报告与下载
+## 第二轮实验结果
+
+正式测试集完整输入的 **Acc2 为 87.65% ± 0.15%**，MAE 为 0.646。三次训练分别答对 575、576、574 条非中性片段，每次共 656 条。移除文字后，准确率由原来的 50.25% 升至 58.23%。新版只读文字时也有 87.45%，因此完整输入的提升主要来自更强的文字分支。移除文字造成的降幅仍有 29.42 个百分点。
+
+| 测试情形 | 旧门控 Acc2 | 新融合 Acc2 | 旧 MAE | 新 MAE |
+| --- | ---: | ---: | ---: | ---: |
+| 完整输入 | 77.85% | 87.65% | 0.959 | 0.646 |
+| 缺文字 | 50.25% | 58.23% | 1.487 | 1.383 |
+| 随机缺 30% | 67.73% | 77.44% | 1.185 | 0.915 |
+| 随机缺 70% | 55.23% | 60.11% | 1.352 | 1.206 |
+
+[Word 追加报告](results/robust/selected/ROBUST_REPORT.docx) · [在线阅读与置信区间](results/robust/selected/ROBUST_REPORT.md) · [训练与复现](results/robust/METHOD.md) · [逐次结果](results/robust/selected/metrics.csv)
+
+![三次训练的平均 Acc2 随每路随机缺失概率变化](results/robust/selected/robustness.png)
+
+只需安装 NumPy 并运行 `python scripts/check_robust_results.py` 即可从保存的预测核对 105 行指标，无需下载原始数据。
+
+第二轮增加三种冻结英文情感编码器和独立音画分支。请按[第二轮流程](results/robust/METHOD.md)运行。下文保留第一版 MVP 的演示、原报告、复现命令及基线结果，方便在相同划分上对照。
+
+## 第一版报告与项目下载
 
 - [正式 PJ 报告（Word）](results/mvp/PJ_REPORT.docx) · [在线阅读（Markdown）](results/mvp/PJ_REPORT.md)
 - [汇报提纲与答辩指南](results/mvp/PRESENTATION_GUIDE.md) · [全部实验指标](results/mvp/summary.csv)
@@ -10,7 +29,7 @@
 
 公开包包含代码、检查点、预测分数、评测记录和报告。CMU-MOSI 输入特征请按下文从数据源下载并校验。离线演示与逐片段预测保留分数，片段原文请查阅数据源。
 
-## 已完成的交付
+## 第一版交付
 
 - `results/mvp/PJ_REPORT.docx`：按课件最后一页整理的正式 PJ 报告，含任务、数据、方法、结果图表、失败案例、局限、贡献占位与引用；Markdown 源稿为同目录 `PJ_REPORT.md`。
 - `results/mvp/PRESENTATION_GUIDE.md`：配套汇报内容、逐页讲稿、可选演示步骤与 12 个实现答辩问题。8 页、8 分钟是排练建议，并非课件规定。

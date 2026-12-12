@@ -12,7 +12,7 @@ def main():
     output = root / "mosi_mvp_public.zip"
     files = [root / name for name in ("README.md", "pyproject.toml", "requirements-lock.txt", ".gitignore")]
     files.append(root / "data/processed/metadata.json")
-    for name in ("src", "scripts", "tests", "results/mvp"):
+    for name in ("src", "scripts", "tests", "results/mvp", "results/robust"):
         files.extend(p for p in (root / name).rglob("*") if p.is_file() and "__pycache__" not in p.parts and not p.name.endswith(".pyc") and not any(part.endswith(".egg-info") for part in p.parts))
     files = sorted(set(files))
     manifest = {}

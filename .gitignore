@@ -11,3 +11,6 @@ data/raw/*.pkl
 /results/reproduce/
 /tmp/
 /*.zip
+/data/advanced/
+/data/raw/encoders/
+/.aris/
